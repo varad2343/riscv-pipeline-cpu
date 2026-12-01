@@ -1,5 +1,7 @@
 # RV32I 5-Stage Pipelined CPU
 
+![riscv-pipeline-cpu technical overview](docs/figure.jpg)
+
 A RISC-V processor in Verilog-2001 with a Python assembler and reference simulator for verification.
 
 ## Pipeline
